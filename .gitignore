@@ -35,3 +35,12 @@ Thumbs.db
 
 # Local configuration
 superuser.txt
+
+# Django runtime data and local credentials
+*.sqlite3
+*.sqlite3-*
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
